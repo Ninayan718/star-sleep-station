@@ -504,7 +504,7 @@ button { -webkit-tap-highlight-color: transparent; }
       editNightModal(lastNight);
     } else if (a === 'theme') {
       state.theme = id; save(); renderAll(); toast('换好啦');
-    } else if (a === 'addBack') {
+    } else if (a === 'addBack' || a === 'manualBack') {
       addBackModal();
     } else if (a === 'addBackOn') {
       addBackModal(id);
